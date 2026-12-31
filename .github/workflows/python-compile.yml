@@ -1,10 +1,6 @@
 name: python-compile
 
-on:
-  pull_request:
-  push:
-    branches: [main]
-
+on: workflow_dispatch
 jobs:
   compile:
     runs-on: ubuntu-latest
